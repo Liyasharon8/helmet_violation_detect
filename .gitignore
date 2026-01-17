@@ -1,5 +1,5 @@
 data/
-
+datasets/
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
@@ -16,10 +16,8 @@ __pycache__/
 
 
 # Ignore model files
-# *.pt
+*.pt
 
-# Ignore yolov5 folder
-yolov5/
 
 # Distribution / packaging
 .Python
